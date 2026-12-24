@@ -15,13 +15,16 @@ In Cursor, open **Settings -> Plugins**, search for **QA.army**, click **Install
   "mcpServers": {
     "qa-army": {
       "type": "http",
-      "url": "https://mcp.qa.army/mcp"
+      "url": "https://mcp.qa.army/mcp",
+      "auth": {
+        "CLIENT_ID": "client_01MAJFM837ZC3J7RMCTTZRRZCT"
+      }
     }
   }
 }
 ```
 
-QA.army uses OAuth 2.1 with dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own QA.army account.
+QA.army uses OAuth 2.1 with PKCE. The plugin ships the public client ID that QA.army registered for Cursor, so there is no client ID, secret, or API key to configure. Each person signs in with their own QA.army account.
 
 ## What agents can do
 

@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.1
+
+- Sign in with the public OAuth client QA.army registered for Cursor instead of dynamic client registration. The consent screen no longer labels Cursor an unverified app.
+
 ## 1.0.0 (initial release)
 
 - Added hosted MCP server configuration pointing to `https://mcp.qa.army/mcp`.
